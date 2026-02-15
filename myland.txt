@@ -1,0 +1,2 @@
+dimentions: 2 acre
+price: 50 lakhs
