@@ -1,0 +1,2 @@
+dimensions: 1500 sqft
+price: 1cr
